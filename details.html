@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Provider Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Submit Provider Details</h1>
+  <form id="providerForm">
+    <label>Name: <input type="text" id="name" required /></label><br/>
+    <label>Phone: <input type="text" id="phone" required /></label><br/>
+    <label>Payment ID: <input type="text" id="paymentId" required /></label><br/>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="statusMessage"></p>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+  <script src="details.js"></script>
+</body>
+</html>
